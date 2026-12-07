@@ -5,6 +5,10 @@ issuer: https://token.actions.githubusercontent.com
 subject: repo:chainguard-dev/infra:ref:refs/heads/main
 claim_pattern:
   job_workflow_ref: chainguard-dev/infra/.github/workflows/.terraform.yaml@.*
+  # A re-run keeps its run's commit, so it runs that commit's workflow and
+  # configuration: a re-run of a superseded deploy re-applies old
+  # configuration. Retry a failed deploy with workflow_dispatch (IE-2237).
+  run_attempt: "1"
 
 permissions:
   administration: write # required to manage the repository
