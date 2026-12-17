@@ -9,5 +9,6 @@ claim_pattern:
 permissions:
   members: read # to read GitHub members
   metadata: read # to read metadata about the org
+  organization_administration: read # to read SAML identities and the audit log, for the users audit's SSO grace window
 
 repositories: [] # Act over all of the repos in the org.
