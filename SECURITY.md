@@ -22,4 +22,4 @@ As a reporter, you can expect:
 - A transparent dialog and timely fix for valid issues.
 - Credit for disclosure, if desired.
 
-Please see the full [Chainguard Vulnerability Disclosure Policy](https://www.chainguard.dev/legal/inbound-vulnerability-disclosure-policy) to learn more.
+Please see the full [Chainguard Vulnerability Disclosure Policy](https://www.chainguard.dev/legal/security-inbound-vulnerability-disclosure-policy) to learn more.
